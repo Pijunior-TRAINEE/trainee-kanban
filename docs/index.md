@@ -12,6 +12,27 @@ Todo módulo tem o mesmo formato, para você aprender a aprender e não apenas a
 4. **Pergunta de pesquisa:** um ponto a ser descoberto de forma independente.
 5. **Entregável documentado:** uma nota curta de aprendizado, versionada no repositório e entregue por Pull Request.
 
+## Como entregar os módulos
+
+Cada módulo rende um **entregável que você mesmo cria** — uma **nota em Markdown** com a reflexão e as
+respostas, mais os artefatos do desafio (diagnóstico, quadro, prints ou exports). **Não há arquivo pronto para
+baixar:** você tem autonomia para produzir e organizar o conteúdo, documentando o raciocínio e não apenas o
+resultado.
+
+A entrega vai para uma pasta própria dentro de `entregas/`, no seu fork do repositório:
+
+```text
+entregas/<seu-nome>/semana-01/modulo-0X/
+├── docs/nota-mXX.md       # sua nota de aprendizado (você cria)
+├── src/                   # código, se o desafio tiver
+├── entregaveis/          # diagnóstico, quadro, prints ou exports
+└── README.md             # como reproduzir a entrega
+```
+
+- O caminho exato da pasta e o título do Pull Request estão no **final de cada módulo**.
+- **Nunca edite** os arquivos de `docs/`.
+- O passo a passo de Fork, commit e Pull Request está no `README.md` do repositório.
+
 ## Escada de ajuda
 
 Ao travar, percorra a escada na ordem e registre suas dúvidas:

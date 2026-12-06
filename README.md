@@ -22,9 +22,9 @@ Você **não** deve alterar os arquivos dentro de `docs/` (que contêm o materia
 3. **Crie a estrutura da sua entrega** dentro de `entregas/<seu-nome>/semana-01/`:
 
 ```
-entregas/<seu-nome>/
+entregas/<seu-nome>/semana-01/modulo-0X/
 ├── docs/
-│   └── nota-m01.md            # Nota em Markdown com reflexão e resposta de pesquisa
+│   └── nota-mXX.md            # Nota em Markdown com reflexão e resposta de pesquisa
 ├── src/                       # Código-fonte (mantenha a pasta mesmo em desafios sem código)
 │   └── .gitkeep
 ├── entregaveis/               # Artefatos textuais, diagnósticos, prints ou exports
