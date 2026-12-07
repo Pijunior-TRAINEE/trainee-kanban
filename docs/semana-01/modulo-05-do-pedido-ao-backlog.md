@@ -191,6 +191,9 @@ Escreva de 3 a 6 linhas na sua nota (seção 5) contendo:
 
 **Onde entregar:** no seu **fork** deste repositório, dentro da pasta exclusiva `entregas/<seu-nome>/semana-01/modulo-05/`, abrindo um **Pull Request** para a `main` com título no padrão `feat(s01-m05): entrega <seu-nome>`.
 
+Os artefatos da entrega são **criados por você** — não há arquivos prontos para baixar. Para a visão
+geral do processo, veja [como entregar os módulos](../index.md#como-entregar-os-modulos).
+
 ### Estrutura de arquivos da sua entrega
 
 ```text

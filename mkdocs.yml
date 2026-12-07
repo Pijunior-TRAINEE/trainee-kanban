@@ -1,5 +1,7 @@
 site_name: Trainee Kanban - Pi Júnior
 site_description: Trainee de Metodologia Ágil e Kanban da diretoria de Projetos da Pi Júnior UFMG
+repo_name: trainee-kanban
+repo_url: https://github.com/Pijunior-TRAINEE/trainee-kanban.git
 docs_dir: docs
 theme:
   name: material
