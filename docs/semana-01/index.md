@@ -6,7 +6,7 @@ Este material foi feito para te dar uma base sólida em Scrum + Kanban sem enrol
 
 - Um módulo por dia: dá para fazer ao longo de uma semana de trabalho, sem pressa.
 - Cada dia constrói em cima do anterior, então vale seguir a ordem.
-- No fim da semana tem o **exercício final** (uma simulação de reunião com cliente) e o **gabarito**, para você conferir sua resposta depois de entregar.
+- No fim da semana tem o **exercício final** (uma simulação de reunião com cliente). O **gabarito** não fica público: depois de abrir o Pull Request, o mentor envia a solução de referência para você comparar com a sua.
 - Todo módulo segue o mesmo formato: mapa do conceito, mínimo para começar, desafio aberto, pergunta de pesquisa e entregável documentado.
 
 ## A trilha
