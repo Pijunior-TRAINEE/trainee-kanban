@@ -1,6 +1,6 @@
 ---
 titulo: "Unindo Scrum e Kanban"
-trilha: "fundamentos (transversal às quatro trilhas)"
+trilha: "kanban"
 nivel: "iniciante"
 tempo_estimado: "Leitura de 15 a 20 min; desafio: 40 a 60 min"
 pre_requisitos: "[Módulo 02](modulo-02-scrum-papeis-eventos-artefatos.md) e [Módulo 03](modulo-03-kanban-na-pratica.md)"
@@ -193,7 +193,7 @@ Escreva de 3 a 6 linhas na sua nota (seção 5) contendo:
 1. O resultado do desafio, dentro da subpasta `entregaveis/` (e/ou `src/`, quando houver código).
 2. Uma **nota em Markdown** com o modelo abaixo, salva em `docs/nota-m04.md`.
 
-**Onde entregar:** no seu **fork** deste repositório, dentro da pasta exclusiva `entregas/<seu-nome>/semana-01/modulo-04/`, abrindo um **Pull Request** para a `main` com título no padrão `feat(s01-m04): entrega <seu-nome>`.
+**Onde entregar:** no seu **fork** deste repositório, dentro da pasta exclusiva `entregas/<seu-nome>/kanban/modulo-04/`, abrindo um **Pull Request** para a `main` com título no padrão `feat(kanban-m04): descrição curta`. A branch segue `feat/kanban-m04-<seu-nome>`.
 
 Os artefatos da entrega são **criados por você** — não há arquivos prontos para baixar. Para a visão
 geral do processo, veja [como entregar os módulos](../index.md#como-entregar-os-modulos).
@@ -201,12 +201,12 @@ geral do processo, veja [como entregar os módulos](../index.md#como-entregar-os
 ### Estrutura de arquivos da sua entrega
 
 ```text
-entregas/<seu-nome>/semana-01/modulo-04/
-├── docs/                      # Documentação extra, diagramas, esquemas ou notas
+entregas/<seu-nome>/kanban/modulo-04/
+├── docs/                      # Nota e documentação extra
 │   └── nota-m04.md            # Nota em Markdown com a reflexão e respostas
-├── src/                       # Código-fonte (desafios com código; gerenciado com uv)
-│   ├── pyproject.toml         # Dependências do desafio (se houver código)
+├── src/                       # Código-fonte (só se o desafio tiver código)
 │   └── main.py                # Script/Entrypoint principal
+├── pyproject.toml             # Dependências com uv (só se houver código Python)
 ├── entregaveis/               # Artefatos textuais, diagnósticos, prints ou exports
 │   └── .gitkeep
 └── README.md                  # Apresentação da entrega e como reproduzir
@@ -215,6 +215,8 @@ entregas/<seu-nome>/semana-01/modulo-04/
 ### Observações
 
 - Não altere nenhum arquivo fora de `entregas/<seu-nome>/`.
+- Módulos sem código **não** criam `src/` nem `pyproject.toml`.
+- Nunca crie uma pasta `.git` dentro da sua entrega.
 - O `README.md` da sua entrega deve explicar **como reproduzir** o que foi feito (usando comandos `uv run ...` caso haja código Python).
 - O `.gitkeep` serve apenas para o Git versionar pastas vazias; pode ser removido assim que você adicionar arquivos reais na pasta.
 - Nomes de arquivos e pastas sempre em minúsculas, sem acentos e sem espaços (use hífen).

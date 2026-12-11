@@ -1,5 +1,8 @@
 site/
 __pycache__/
 .venv/
-site/
-interno/
+.DS_Store
+
+# Gabarito da equipe: nunca commitar
+interno/respostas-pesquisa.md
+interno/gabarito-*.md

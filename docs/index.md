@@ -22,8 +22,8 @@ resultado.
 A entrega vai para uma pasta própria dentro de `entregas/`, no seu fork do repositório:
 
 ```text
-entregas/<seu-nome>/semana-01/modulo-0X/
-├── docs/nota-mXX.md       # sua nota de aprendizado (você cria)
+entregas/<seu-nome>/kanban/modulo-0X/
+├── docs/nota-m0X.md       # sua nota de aprendizado (você cria)
 ├── src/                   # código, se o desafio tiver
 ├── entregaveis/          # diagnóstico, quadro, prints ou exports
 └── README.md             # como reproduzir a entrega
